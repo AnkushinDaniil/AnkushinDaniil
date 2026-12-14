@@ -1,27 +1,22 @@
 # Daniil Ankushin
 
-**Ethereum core developer @ [Nethermind](https://nethermind.io)** — execution clients, EVM, consensus-critical code. [Protocol Guild](https://protocol-guild.readthedocs.io) member.
+Ethereum core dev at [Nethermind](https://github.com/NethermindEth/nethermind). [Protocol Guild](https://github.com/protocolguild/documentation/blob/main/docs/01-membership.md) member.
 
-## What I work on
+## Now
 
-**Native Account Abstraction (Frame Transactions).** Implementing [EIP-8141](https://eips.ethereum.org/EIPS/eip-8141) (Frame Transaction), [EIP-8250](https://eips.ethereum.org/EIPS/eip-8250) (keyed nonces) and [EIP-8272](https://eips.ethereum.org/EIPS/eip-8272) (recent roots) in the Nethermind execution client. Implementation work surfaces gaps in the specs — payload layout, signature hashing, gas accounting, mempool rules — which I fix upstream in [ethereum/EIPs](https://github.com/ethereum/EIPs/pulls?q=is%3Apr+author%3AAnkushinDaniil+is%3Amerged). My own proposal: [ERC-8403](https://github.com/ethereum/ERCs/pull/1979) (Account Authority Lifecycle) — a unified add/rotate/revoke lifecycle for native-AA accounts. Co-author of [EIP-7906](https://eips.ethereum.org/EIPS/eip-7906) (Transaction Assertions via State Diff Opcode).
+Native account abstraction and post-quantum accounts.
 
-**Nethermind execution client.** EVM gas policy, JSON-RPC correctness and bounds, snap sync, transaction pool, block access lists, networking hardening.
+- I implement frame transactions ([EIP-8141](https://eips.ethereum.org/EIPS/eip-8141), 8250, 8272) in the Nethermind client and fix the specs where the code shows gaps: [merged PRs in ethereum/EIPs](https://github.com/ethereum/EIPs/pulls?q=is%3Apr+author%3AAnkushinDaniil+is%3Amerged).
+- I wrote [ERC-8403](https://eips.ethereum.org/EIPS/eip-8403), how an account adds, rotates and revokes keys. Try it: [erc8403-demo](https://github.com/AnkushinDaniil/erc8403-demo) runs it on two Nethermind nodes, [erc-8403-poc](https://github.com/AnkushinDaniil/erc-8403-poc) has the verifier and 37 attack cases.
+- Co-author of [EIP-7906](https://eips.ethereum.org/EIPS/eip-7906).
+- Writing: [post-quantum keys in ERC-8403](https://ethresear.ch/t/erc-8403-an-account-as-one-hash-and-post-quantum-keys/26147), [frame tx mempool admission](https://ethresear.ch/t/order-dependence-as-the-classifying-dimension-for-frame-transaction-mempool-admission/25934), [public-mempool gas sponsorship needs escrow, a bond, or trust](https://ethresear.ch/t/25995).
 
-**Nethermind Arbitrum.** Core contributor and primary reviewer on the C# Arbitrum execution client: ArbOS multi-dimensional gas pricing, Stylus integration, and the differential-comparison test harness that proves the client matches reference Nitro.
+## Also
 
-**Previously.** [Juno](https://github.com/NethermindEth/juno) StarkNet full node (JSON-RPC v0.6–v0.8, fee estimation), Flashbots order-flow-auction reference implementation, Monomer (Cosmos SDK chains as OP-Stack rollups).
+- Client performance, e.g. Keccak-256 up to 9.9% faster on 4 KiB inputs (NethermindEth/nethermind#16115).
+- I build with AI agents in the loop: flaky tests fixed by an agent in CI (NethermindEth/nethermind#15014), recurring review comments turned into build rules (NethermindEth/nethermind#16225), and [grove](https://github.com/AnkushinDaniil/grove), a tree-of-agents manager for AI coding CLIs.
+- Before: Nethermind's [Arbitrum client](https://github.com/ArbitrumFoundation/nethermind-arbitrum), [Juno](https://github.com/NethermindEth/juno) (Starknet).
 
-## Projects
+C# / .NET, Go, Solidity, EVM internals.
 
-- [whitebox](https://github.com/AnkushinDaniil/whitebox) — Ethereum's execution layer made transparent: explorable explanations and a live Merkle-Patricia-Trie visualizer
-- [grove](https://github.com/AnkushinDaniil/grove) — tree-of-agents manager for AI coding CLIs, built on tmux and git worktrees
-- [noti](https://github.com/AnkushinDaniil/noti) — phone notifications for Claude Code, plus an MCP tool to answer its questions from your phone
-
-## Stack
-
-C# / .NET · Go · Rust · Solidity · EVM internals · devp2p · RocksDB
-
-## Contact
-
-[LinkedIn](https://linkedin.com/in/daniil-ankushin) · [X](https://x.com/Ankuinf) · [Telegram](https://t.me/ankushin_d) · ankushin.daniil42@gmail.com
+Email is the easiest way to reach me. [LinkedIn](https://www.linkedin.com/in/daniil-ankushin/) · [X](https://x.com/Ankuinf)
